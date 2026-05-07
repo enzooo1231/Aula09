@@ -1,8 +1,9 @@
 package br.techgeo.forma;
 
+import br.techgeo.Forma;
 import br.techgeo.ponto.Ponto;
 
-public class Circulo {
+public class Circulo extends Forma  {
 
     private double raio;
     private Ponto ponto;
@@ -31,10 +32,10 @@ public class Circulo {
 
     @Override
     public String toString() {
-        return "Raio: " + getRaio() + "Ponto:" + getPonto();
+        return "Raio: " + raio + "Ponto:" + ponto.toString();
     }
 
-    double calcularArea(){
+    public double calcularArea(){
         double area;
 
         return area = Math.PI * Math.pow(raio, 2);

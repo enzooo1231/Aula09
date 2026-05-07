@@ -1,8 +1,9 @@
 package br.techgeo.forma;
 
+import br.techgeo.Forma;
 import br.techgeo.ponto.Ponto;
 
-public class Cilindro {
+public class Cilindro extends Forma implements Volume{
     private double raio;
     private double altura;
     private Ponto ponto;
@@ -19,11 +20,17 @@ public class Cilindro {
         return area;
     }
 
-    public double volume(){
+    public double calcularVolume(){
         double volume;
         volume = Math.PI * Math.pow(raio, 2) * altura;
         return volume;
     }
 
-
+    @Override
+    public String toString() {
+        return "Cilindro{" +
+                "raio=" + raio +
+                ", altura=" + altura +
+                '}';
+    }
 }
